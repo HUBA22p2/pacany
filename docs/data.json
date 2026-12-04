@@ -1,5 +1,5 @@
 {
- "updated": "05.12 00:57",
+ "updated": "05.12 01:23",
  "week": "2026-W49",
  "people": [
   {
@@ -15,7 +15,13 @@
     "deadline": "пн 07.12",
     "overdue": false
    },
-   "debts": []
+   "debts": [],
+   "streak": 0,
+   "ach": [],
+   "goal": "DevOps-инженер уровня CKA",
+   "roadmap": 0,
+   "stage": "Основы Linux и сетей",
+   "weak": ""
   },
   {
    "name": "Кирилл",
@@ -30,7 +36,13 @@
     "deadline": "сб 05.12",
     "overdue": false
    },
-   "debts": []
+   "debts": [],
+   "streak": 0,
+   "ach": [],
+   "goal": "",
+   "roadmap": 0,
+   "stage": "",
+   "weak": ""
   },
   {
    "name": "Никита",
@@ -45,7 +57,13 @@
     "deadline": "сб 05.12",
     "overdue": false
    },
-   "debts": []
+   "debts": [],
+   "streak": 0,
+   "ach": [],
+   "goal": "",
+   "roadmap": 0,
+   "stage": "",
+   "weak": ""
   }
  ],
  "project": null
