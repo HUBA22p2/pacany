@@ -12,7 +12,8 @@ text-transform:uppercase;letter-spacing:.06em}.mut{color:var(--mut);font-size:13
 .bad{color:var(--bad)}.ok{color:var(--ok)}.bar{height:8px;border-radius:99px;background:rgba(127,127,127,.2);overflow:hidden;margin:8px 0}
 .bar>i{display:block;height:100%;background:var(--acc)}ul{margin:6px 0 0;padding-left:18px}li{margin:3px 0}a{color:var(--acc)}
 </style></head><body><main><h1>Прогресс пацанов</h1><div class="mut" id="upd">загрузка…</div>
-<h2>Рейтинг недели</h2><div id="board"></div><h2>Таски</h2><div id="tasks"></div><h2>Долги</h2><div id="debts"></div>
+<h2>Рейтинг недели</h2><div id="board"></div><h2>Роадмапы</h2><div id="rm"></div><h2>Таски</h2><div id="tasks"></div>
+<h2>Долги</h2><div id="debts"></div><h2>Ачивки</h2><div id="ach"></div>
 <div id="projwrap"></div></main><script>
 const tg=window.Telegram&&Telegram.WebApp;if(tg){tg.ready();tg.expand()}
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -20,10 +21,13 @@ fetch("data.json?"+Date.now()).then(r=>r.json()).then(d=>{
 document.getElementById("upd").textContent="обновлено "+d.updated;
 document.getElementById("board").innerHTML=d.people.map((p,i)=>`<div class="card row"><div>${i+1}. <b>${esc(p.name)}</b>
 <span class="tag">${esc(p.role)}</span><span class="tag">ур. ${p.level}</span></div><div class="pts" style="text-align:right;white-space:nowrap">${p.points_week} б.
-<div class="mut" style="font-weight:400">всего ${p.points} · тасок ${p.done}</div></div></div>`).join("")||'<div class="mut">пока пусто</div>';
+<div class="mut" style="font-weight:400">всего ${p.points} · тасок ${p.done} · серия ${p.streak||0} дн.</div></div></div>`).join("")||'<div class="mut">пока пусто</div>';
 document.getElementById("tasks").innerHTML=d.people.map(p=>p.task?`<div class="card"><div class="row"><b>${esc(p.name)}: ${esc(p.task.title)}</b>
 <span class="${p.task.overdue?"bad":"mut"}">${p.task.overdue?"просрочено":"до "+esc(p.task.deadline)}</span></div>
 <div class="mut">${esc(p.task.text)}</div></div>`:`<div class="card mut">${esc(p.name)}: таски нет</div>`).join("");
+document.getElementById("rm").innerHTML=d.people.map(p=>p.goal?`<div class="card"><div class="row"><b>${esc(p.name)} → ${esc(p.goal)}</b>
+<span class="mut">${p.roadmap}%</span></div><div class="bar"><i style="width:${p.roadmap}%"></i></div><div class="mut">сейчас: ${esc(p.stage)}${p.weak?" · подтянуть: "+esc(p.weak):""}</div></div>`:"").join("")||'<div class="card mut">роадмапов пока нет — «саня, мой роадмап»</div>';
+document.getElementById("ach").innerHTML=d.people.map(p=>`<div class="card"><b>${esc(p.name)}</b> ${(p.ach||[]).map(a=>`<span class="tag">${esc(a)}</span>`).join("")||'<span class="mut">пока пусто</span>'}</div>`).join("");
 const debts=d.people.flatMap(p=>p.debts.map(x=>`<li><b>${esc(p.name)}</b> — ${esc(x)}</li>`));
 document.getElementById("debts").innerHTML=debts.length?`<div class="card"><ul>${debts.join("")}</ul></div>`:'<div class="card ok">долгов нет</div>';
 if(d.project){const pr=d.project;document.getElementById("projwrap").innerHTML=`<h2>Общий проект</h2><div class="card">
