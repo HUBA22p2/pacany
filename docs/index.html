@@ -33,6 +33,6 @@ document.getElementById("debts").innerHTML=debts.length?`<div class="card"><ul>$
 if(d.project){const pr=d.project;document.getElementById("projwrap").innerHTML=`<h2>Общий проект</h2><div class="card">
 <div class="row"><b>${esc(pr.name)}</b>${pr.repo?`<a href="${esc(pr.repo)}">репо</a>`:""}</div><div class="mut">${esc(pr.pitch)}</div>
 <div class="bar"><i style="width:${pr.progress}%"></i></div><div class="mut">готово ${pr.progress}%</div>
-<ul>${pr.items.map(i=>`<li class="${i.state==="closed"?"ok":""}">${i.n?"#"+i.n+" ":""}${esc(i.title)} <span class="mut">— ${esc(i.who)}</span></li>`).join("")}</ul></div>`}
+<ul>${pr.items.map(i=>`<li class="${i.state==="closed"?"ok":(i.overdue?"bad":"")}">${i.n?"#"+i.n+" ":""}${esc(i.title)} <span class="mut">— ${esc(i.who)}${i.deadline&&i.state!=="closed"?", до "+esc(i.deadline):""}</span></li>`).join("")}</ul></div>`}
 }).catch(()=>{document.getElementById("upd").textContent="не удалось загрузить данные"});
 </script></body></html>
