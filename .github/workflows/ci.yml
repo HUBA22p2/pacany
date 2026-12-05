@@ -1,0 +1,28 @@
+name: CI
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: |
+          pip install ruff pytest
+          if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
+      - name: Lint (ruff)
+        run: ruff check . --output-format=github || (echo "ruff нашёл проблемы" && exit 1)
+      - name: Tests (pytest)
+        run: |
+          if ls tests/ test_*.py */test_*.py >/dev/null 2>&1; then pytest -q; else echo "тестов пока нет"; fi
+      - name: Shell scripts
+        run: |
+          files=$(git ls-files '*.sh'); if [ -n "$files" ]; then sudo apt-get -qq install -y shellcheck && shellcheck $files; fi
+      - name: Docker build
+        run: |
+          if [ -f Dockerfile ]; then docker build -t ci-check .; else echo "Dockerfile нет"; fi
