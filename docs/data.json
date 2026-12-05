@@ -1,5 +1,5 @@
 {
- "updated": "05.12 11:58",
+ "updated": "05.12 12:17",
  "week": "2026-W49",
  "people": [
   {
@@ -76,61 +76,81 @@
     "n": 1,
     "title": "Базовый docker-compose с Mosquitto, InfluxDB и Grafana",
     "who": "лёха",
-    "state": "open"
+    "state": "open",
+    "deadline": "пн 07.12",
+    "overdue": false
    },
    {
     "n": 2,
     "title": "Настройка аутентификации и прав Mosquitto + постоянное хранение",
     "who": "Кирилл",
-    "state": "open"
+    "state": "open",
+    "deadline": "ср 09.12",
+    "overdue": false
    },
    {
     "n": 3,
     "title": "Генератор телеметрии датчиков (temperature, humidity)",
     "who": "Никита",
-    "state": "open"
+    "state": "open",
+    "deadline": "ср 09.12",
+    "overdue": false
    },
    {
     "n": 4,
     "title": "Интеграция Telegraf для сбора MQTT данных в InfluxDB и Dockerfile эмулятора",
     "who": "лёха",
-    "state": "open"
+    "state": "open",
+    "deadline": "сб 12.12",
+    "overdue": false
    },
    {
     "n": 5,
     "title": "Обработка команд и датчик движения (motion)",
     "who": "Никита",
-    "state": "open"
+    "state": "open",
+    "deadline": "пт 11.12",
+    "overdue": false
    },
    {
     "n": 6,
     "title": "Дашборд в Grafana через Provisioning",
     "who": "Кирилл",
-    "state": "open"
+    "state": "open",
+    "deadline": "вт 15.12",
+    "overdue": false
    },
    {
     "n": 7,
     "title": "Настройка CI/CD пайплайна в GitHub Actions",
     "who": "лёха",
-    "state": "open"
+    "state": "open",
+    "deadline": "вт 15.12",
+    "overdue": false
    },
    {
     "n": 8,
     "title": "CLI-интерфейс, мультиустройства и инъекция аномалий",
     "who": "Никита",
-    "state": "open"
+    "state": "open",
+    "deadline": "пн 14.12",
+    "overdue": false
    },
    {
     "n": 9,
     "title": "Настройка алертинга на критические пороги метрик",
     "who": "Кирилл",
-    "state": "open"
+    "state": "open",
+    "deadline": "чт 17.12",
+    "overdue": false
    },
    {
     "n": 10,
     "title": "Скрипты автоматического резервного копирования данных",
     "who": "Кирилл",
-    "state": "open"
+    "state": "open",
+    "deadline": "сб 19.12",
+    "overdue": false
    }
   ]
  }
