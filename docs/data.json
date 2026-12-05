@@ -1,5 +1,5 @@
 {
- "updated": "05.12 01:23",
+ "updated": "05.12 11:58",
  "week": "2026-W49",
  "people": [
   {
@@ -66,5 +66,72 @@
    "weak": ""
   }
  ],
- "project": null
+ "project": {
+  "name": "IoT‑Sim",
+  "pitch": "Эмулятор сети IoT‑устройств для тестов и демонстраций без реального железа.",
+  "repo": "https://github.com/HUBA22p2/pacany",
+  "progress": 0,
+  "items": [
+   {
+    "n": 1,
+    "title": "Базовый docker-compose с Mosquitto, InfluxDB и Grafana",
+    "who": "лёха",
+    "state": "open"
+   },
+   {
+    "n": 2,
+    "title": "Настройка аутентификации и прав Mosquitto + постоянное хранение",
+    "who": "Кирилл",
+    "state": "open"
+   },
+   {
+    "n": 3,
+    "title": "Генератор телеметрии датчиков (temperature, humidity)",
+    "who": "Никита",
+    "state": "open"
+   },
+   {
+    "n": 4,
+    "title": "Интеграция Telegraf для сбора MQTT данных в InfluxDB и Dockerfile эмулятора",
+    "who": "лёха",
+    "state": "open"
+   },
+   {
+    "n": 5,
+    "title": "Обработка команд и датчик движения (motion)",
+    "who": "Никита",
+    "state": "open"
+   },
+   {
+    "n": 6,
+    "title": "Дашборд в Grafana через Provisioning",
+    "who": "Кирилл",
+    "state": "open"
+   },
+   {
+    "n": 7,
+    "title": "Настройка CI/CD пайплайна в GitHub Actions",
+    "who": "лёха",
+    "state": "open"
+   },
+   {
+    "n": 8,
+    "title": "CLI-интерфейс, мультиустройства и инъекция аномалий",
+    "who": "Никита",
+    "state": "open"
+   },
+   {
+    "n": 9,
+    "title": "Настройка алертинга на критические пороги метрик",
+    "who": "Кирилл",
+    "state": "open"
+   },
+   {
+    "n": 10,
+    "title": "Скрипты автоматического резервного копирования данных",
+    "who": "Кирилл",
+    "state": "open"
+   }
+  ]
+ }
 }
