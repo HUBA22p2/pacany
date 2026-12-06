@@ -1,5 +1,5 @@
 {
- "updated": "05.12 12:17",
+ "updated": "06.12 22:52",
  "week": "2026-W49",
  "people": [
   {
@@ -34,9 +34,11 @@
     "title": "Настройка DHCP‑relay на MikroTik",
     "text": "В конфигурации MikroTik реализуй DHCP‑relay, чтобы клиенты в VLAN 20 получали адреса от центрального DHCP‑сервера в VLAN 10. Добавь firewall‑правило, разрешающее только нужный трафик, и задокументируй изменения.",
     "deadline": "сб 05.12",
-    "overdue": false
+    "overdue": true
    },
-   "debts": [],
+   "debts": [
+    "проставляется пивом всем троим"
+   ],
    "streak": 0,
    "ach": [],
    "goal": "",
@@ -55,9 +57,11 @@
     "title": "FastAPI с асинхронным CRUD",
     "text": "Создай небольшое приложение FastAPI, реализующее асинхронные CRUD‑операции над SQLite через SQLAlchemy (async). Добавь базовые unit‑тесты с pytest и Docker‑файл для локального запуска.",
     "deadline": "сб 05.12",
-    "overdue": false
+    "overdue": true
    },
-   "debts": [],
+   "debts": [
+    "получает доп. таску поверх основной"
+   ],
    "streak": 0,
    "ach": [],
    "goal": "",
@@ -151,6 +155,30 @@
     "state": "open",
     "deadline": "сб 19.12",
     "overdue": false
+   }
+  ],
+  "burn": [
+   {
+    "d": "2026-12-06",
+    "open": 10
+   }
+  ],
+  "total": 10
+ },
+ "season": {
+  "month": "2026-12",
+  "rows": [
+   {
+    "name": "лёха",
+    "points": 0
+   },
+   {
+    "name": "Кирилл",
+    "points": 0
+   },
+   {
+    "name": "Никита",
+    "points": 0
    }
   ]
  }
