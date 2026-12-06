@@ -1,0 +1,14 @@
+name: Фича / задача
+description: Новая задача в проект
+labels: [task]
+body:
+  - type: textarea
+    attributes: {label: Что сделать}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: Критерий готовности, placeholder: "- [ ] ...\n- [ ] тесты\n- [ ] доки"}
+    validations: {required: true}
+  - type: dropdown
+    attributes: {label: Роль, options: [python, devops, sysadmin]}
+  - type: input
+    attributes: {label: Зависит от, placeholder: "#1, #3"}
