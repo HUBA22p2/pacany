@@ -1,5 +1,5 @@
 {
- "updated": "08.12 00:10",
+ "updated": "08.12 10:06",
  "week": "2026-W50",
  "people": [
   {
@@ -19,12 +19,16 @@
     "неделю носит прозвище «джун недели» — Саня так и зовёт",
     "проставляется пивом всем троим"
    ],
-   "streak": 1,
+   "streak": 2,
    "ach": [],
    "goal": "DevOps-инженер уровня CKA",
    "roadmap": 0,
    "stage": "Основы Linux и сетей",
-   "weak": ""
+   "weak": "",
+   "hist": [],
+   "months": [],
+   "hours": null,
+   "leave": false
   },
   {
    "name": "Кирилл",
@@ -47,7 +51,11 @@
    "goal": "",
    "roadmap": 0,
    "stage": "",
-   "weak": ""
+   "weak": "",
+   "hist": [],
+   "months": [],
+   "hours": null,
+   "leave": false
   },
   {
    "name": "Никита",
@@ -70,7 +78,11 @@
    "goal": "",
    "roadmap": 0,
    "stage": "",
-   "weak": ""
+   "weak": "",
+   "hist": [],
+   "months": [],
+   "hours": null,
+   "leave": false
   }
  ],
  "project": {
