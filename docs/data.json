@@ -1,41 +1,13 @@
 {
- "updated": "08.12 13:05",
+ "updated": "08.12 13:15",
  "week": "2026-W50",
  "people": [
-  {
-   "name": "лёха",
-   "role": "девопс",
-   "level": 2,
-   "points_week": 0,
-   "points": 0,
-   "done": 0,
-   "task": {
-    "title": "Настройка LVM и резервного снапшота",
-    "text": "Создай на своём Linux‑ПК LVM‑том с двумя логическими томами, смонтируй их в /data и /backup. Настрой автоматический снапшот /data каждые 30 минут с помощью LVM‑snapshot и cron, сохраняй его в /backup. Проверь, что можно откатиться к последнему снапшоту.",
-    "deadline": "пн 07.12",
-    "overdue": true
-   },
-   "debts": [
-    "неделю носит прозвище «джун недели» — Саня так и зовёт",
-    "проставляется пивом всем троим"
-   ],
-   "streak": 2,
-   "ach": [],
-   "goal": "DevOps-инженер уровня CKA",
-   "roadmap": 0,
-   "stage": "Основы Linux и сетей",
-   "weak": "",
-   "hist": [],
-   "months": [],
-   "hours": null,
-   "leave": false
-  },
   {
    "name": "Кирилл",
    "role": "сисадмин",
    "level": 2,
-   "points_week": 0,
-   "points": 0,
+   "points_week": 0.5,
+   "points": 0.5,
    "done": 0,
    "task": {
     "title": "Настройка DHCP‑relay на MikroTik",
@@ -53,7 +25,45 @@
    "stage": "",
    "weak": "",
    "hist": [],
-   "months": [],
+   "months": [
+    {
+     "m": "2026-12",
+     "p": 0.5
+    }
+   ],
+   "hours": null,
+   "leave": false
+  },
+  {
+   "name": "лёха",
+   "role": "девопс",
+   "level": 2,
+   "points_week": 0.0,
+   "points": 0.0,
+   "done": 0,
+   "task": {
+    "title": "Настройка LVM и резервного снапшота",
+    "text": "Создай на своём Linux‑ПК LVM‑том с двумя логическими томами, смонтируй их в /data и /backup. Настрой автоматический снапшот /data каждые 30 минут с помощью LVM‑snapshot и cron, сохраняй его в /backup. Проверь, что можно откатиться к последнему снапшоту.",
+    "deadline": "пн 07.12",
+    "overdue": true
+   },
+   "debts": [
+    "неделю носит прозвище «джун недели» — Саня так и зовёт",
+    "проставляется пивом всем троим"
+   ],
+   "streak": 2,
+   "ach": [],
+   "goal": "DevOps-инженер уровня CKA",
+   "roadmap": 0,
+   "stage": "Основы Linux и сетей",
+   "weak": "@hubbbbaru — Ок, вопросик: «Если в iptables ты создал правило DROP для входящего трафика н…",
+   "hist": [],
+   "months": [
+    {
+     "m": "2026-12",
+     "p": 0.0
+    }
+   ],
    "hours": null,
    "leave": false
   },
@@ -192,12 +202,12 @@
   "month": "2026-12",
   "rows": [
    {
-    "name": "лёха",
-    "points": 0
+    "name": "Кирилл",
+    "points": 0.5
    },
    {
-    "name": "Кирилл",
-    "points": 0
+    "name": "лёха",
+    "points": 0.0
    },
    {
     "name": "Никита",
