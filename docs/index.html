@@ -13,7 +13,7 @@ text-transform:uppercase;letter-spacing:.06em}.mut{color:var(--mut);font-size:13
 .bar>i{display:block;height:100%;background:var(--acc)}ul{margin:6px 0 0;padding-left:18px}li{margin:3px 0}a{color:var(--acc)}
 </style></head><body><main><h1>Прогресс пацанов</h1><div class="mut" id="upd">загрузка…</div>
 <h2>Рейтинг недели</h2><div id="board"></div><h2>Сезон</h2><div id="season"></div><h2>Роадмапы</h2><div id="rm"></div><h2>Таски</h2><div id="tasks"></div>
-<h2>Долги</h2><div id="debts"></div><h2>Ачивки</h2><div id="ach"></div>
+<h2>Долги</h2><div id="debts"></div><h2>Ачивки</h2><div id="ach"></div><h2>Личные страницы</h2><div id="me"></div>
 <div id="projwrap"></div></main><script>
 const tg=window.Telegram&&Telegram.WebApp;if(tg){tg.ready();tg.expand()}
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -28,7 +28,12 @@ document.getElementById("tasks").innerHTML=d.people.map(p=>p.task?`<div class="c
 document.getElementById("rm").innerHTML=d.people.map(p=>p.goal?`<div class="card"><div class="row"><b>${esc(p.name)} → ${esc(p.goal)}</b>
 <span class="mut">${p.roadmap}%</span></div><div class="bar"><i style="width:${p.roadmap}%"></i></div><div class="mut">сейчас: ${esc(p.stage)}${p.weak?" · подтянуть: "+esc(p.weak):""}</div></div>`:"").join("")||'<div class="card mut">роадмапов пока нет — «саня, мой роадмап»</div>';
 document.getElementById("ach").innerHTML=d.people.map(p=>`<div class="card"><b>${esc(p.name)}</b> ${(p.ach||[]).map(a=>`<span class="tag">${esc(a)}</span>`).join("")||'<span class="mut">пока пусто</span>'}</div>`).join("");
-if(d.season){document.getElementById("season").innerHTML=`<div class="card">${d.season.rows.map((r,i)=>`<div class="row"><span>${i+1}. ${esc(r.name)}</span><span class="pts">${r.points} б.</span></div>`).join("")}<div class="mut">месяц ${esc(d.season.month)} — чемпиону проставляются</div></div>`}
+if(d.season){document.getElementById("season").innerHTML=`<div class="card">${d.season.rows.map((r,i)=>`<div class="row"><span>${i+1}. ${esc(r.name)}</span><span class="pts">${r.points} б.</span></div>`).join("")}<div class="mut">месяц ${esc(d.season.month)} · до конца ${d.season.days_left??"?"} дн.</div><div class="mut">Приз: ${esc(d.season.prize||"последний проставляется чемпиону")}</div></div>`}
+document.getElementById("me").innerHTML=d.people.map(p=>{const mx=Math.max(1,...(p.months||[]).map(m=>Math.abs(m.p)));
+return `<details class="card"><summary><b>${esc(p.name)}</b> <span class="mut">${p.leave?"на заморозке · ":""}${p.hours!=null?p.hours+" ч на неделе · ":""}всего ${p.points} б.</span></summary>
+${(p.months||[]).length?`<div style="display:flex;gap:6px;align-items:flex-end;height:60px;margin:10px 0">${p.months.map(m=>`<div style="flex:1;text-align:center"><div style="height:${Math.round(Math.abs(m.p)/mx*44)}px;background:${m.p<0?"var(--bad)":"var(--acc)"};border-radius:4px"></div><div class="mut" style="font-size:11px">${esc(m.m.slice(5))}·${m.p}</div></div>`).join("")}</div>`:""}
+${(p.hist||[]).length?`<ul>${p.hist.map(h=>`<li>${esc(h.d)} — ${esc(h.title)} <span class="${h.late?"bad":"ok"}">+${h.pts}${h.late?" (поздно)":""}</span></li>`).join("")}</ul>`:'<div class="mut">сданных тасок пока нет</div>'}
+${p.goal?`<div class="mut" style="margin-top:6px">роадмап: ${esc(p.goal)} — ${p.roadmap}%</div>`:""}</details>`}).join("");
 const debts=d.people.flatMap(p=>p.debts.map(x=>`<li><b>${esc(p.name)}</b> — ${esc(x)}</li>`));
 document.getElementById("debts").innerHTML=debts.length?`<div class="card"><ul>${debts.join("")}</ul></div>`:'<div class="card ok">долгов нет</div>';
 if(d.project){const pr=d.project;document.getElementById("projwrap").innerHTML=`<h2>Общий проект</h2><div class="card">
