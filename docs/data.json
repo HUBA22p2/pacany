@@ -1,7 +1,43 @@
 {
- "updated": "08.12 17:41",
+ "updated": "08.12 17:51",
  "week": "2026-W50",
  "people": [
+  {
+   "name": "Никита",
+   "role": "питонист",
+   "level": 2,
+   "points_week": 4.0,
+   "points": 4.0,
+   "done": 1,
+   "task": null,
+   "debts": [
+    "получает доп. таску поверх основной"
+   ],
+   "streak": 2,
+   "ach": [
+    "Первая таска"
+   ],
+   "goal": "",
+   "roadmap": 0,
+   "stage": "",
+   "weak": "",
+   "hist": [
+    {
+     "d": "08.12",
+     "title": "FastAPI с асинхронным CRUD",
+     "pts": 2.0,
+     "late": true
+    }
+   ],
+   "months": [
+    {
+     "m": "2026-12",
+     "p": 4.0
+    }
+   ],
+   "hours": null,
+   "leave": false
+  },
   {
    "name": "Кирилл",
    "role": "сисадмин",
@@ -64,33 +100,6 @@
      "p": 0.0
     }
    ],
-   "hours": null,
-   "leave": false
-  },
-  {
-   "name": "Никита",
-   "role": "питонист",
-   "level": 2,
-   "points_week": 0,
-   "points": 0,
-   "done": 0,
-   "task": {
-    "title": "FastAPI с асинхронным CRUD",
-    "text": "Создай небольшое приложение FastAPI, реализующее асинхронные CRUD‑операции над SQLite через SQLAlchemy (async). Добавь базовые unit‑тесты с pytest и Docker‑файл для локального запуска.",
-    "deadline": "сб 05.12",
-    "overdue": true
-   },
-   "debts": [
-    "получает доп. таску поверх основной"
-   ],
-   "streak": 1,
-   "ach": [],
-   "goal": "",
-   "roadmap": 0,
-   "stage": "",
-   "weak": "",
-   "hist": [],
-   "months": [],
    "hours": null,
    "leave": false
   }
@@ -202,16 +211,16 @@
   "month": "2026-12",
   "rows": [
    {
+    "name": "Никита",
+    "points": 4.0
+   },
+   {
     "name": "Кирилл",
     "points": 0.5
    },
    {
     "name": "лёха",
     "points": 0.0
-   },
-   {
-    "name": "Никита",
-    "points": 0
    }
   ],
   "prize": "последний проставляется чемпиону",
