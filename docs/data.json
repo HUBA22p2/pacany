@@ -1,13 +1,13 @@
 {
- "updated": "08.12 17:51",
+ "updated": "08.12 18:01",
  "week": "2026-W50",
  "people": [
   {
    "name": "Никита",
    "role": "питонист",
    "level": 2,
-   "points_week": 4.0,
-   "points": 4.0,
+   "points_week": 1.0,
+   "points": 1.0,
    "done": 1,
    "task": null,
    "debts": [
@@ -32,7 +32,7 @@
    "months": [
     {
      "m": "2026-12",
-     "p": 4.0
+     "p": 1.0
     }
    ],
    "hours": null,
@@ -212,7 +212,7 @@
   "rows": [
    {
     "name": "Никита",
-    "points": 4.0
+    "points": 1.0
    },
    {
     "name": "Кирилл",
