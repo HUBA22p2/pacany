@@ -1,7 +1,39 @@
 {
- "updated": "09.12 11:11",
+ "updated": "09.12 13:06",
  "week": "2026-W50",
  "people": [
+  {
+   "name": "Кирилл",
+   "role": "сисадмин",
+   "level": 1,
+   "points_week": 1.0,
+   "points": 1.0,
+   "done": 0,
+   "task": {
+    "title": "Настройка DNS‑forwarder в Docker",
+    "text": "Разверни контейнер с Bind9, сконфигурируй его как DNS‑forwarder к публичным DNS‑серверам. Настрой локальный клиент (Linux) использовать этот сервер. Проверь резолвинг внутренних и внешних доменов.",
+    "deadline": "сб 12.12",
+    "overdue": false
+   },
+   "debts": [
+    "проставляется пивом всем троим"
+   ],
+   "streak": 1,
+   "ach": [],
+   "goal": "",
+   "roadmap": 0,
+   "stage": "",
+   "weak": "Настройка DHCP‑relay на MikroTik",
+   "hist": [],
+   "months": [
+    {
+     "m": "2026-12",
+     "p": 1.0
+    }
+   ],
+   "hours": null,
+   "leave": false
+  },
   {
    "name": "Никита",
    "role": "питонист",
@@ -39,38 +71,6 @@
     {
      "m": "2026-12",
      "p": 1.0
-    }
-   ],
-   "hours": null,
-   "leave": false
-  },
-  {
-   "name": "Кирилл",
-   "role": "сисадмин",
-   "level": 1,
-   "points_week": 0.5,
-   "points": 0.5,
-   "done": 0,
-   "task": {
-    "title": "Настройка DNS‑forwarder в Docker",
-    "text": "Разверни контейнер с Bind9, сконфигурируй его как DNS‑forwarder к публичным DNS‑серверам. Настрой локальный клиент (Linux) использовать этот сервер. Проверь резолвинг внутренних и внешних доменов.",
-    "deadline": "сб 12.12",
-    "overdue": false
-   },
-   "debts": [
-    "проставляется пивом всем троим"
-   ],
-   "streak": 1,
-   "ach": [],
-   "goal": "",
-   "roadmap": 0,
-   "stage": "",
-   "weak": "Настройка DHCP‑relay на MikroTik",
-   "hist": [],
-   "months": [
-    {
-     "m": "2026-12",
-     "p": 0.5
     }
    ],
    "hours": null,
@@ -223,12 +223,12 @@
   "month": "2026-12",
   "rows": [
    {
-    "name": "Никита",
+    "name": "Кирилл",
     "points": 1.0
    },
    {
-    "name": "Кирилл",
-    "points": 0.5
+    "name": "Никита",
+    "points": 1.0
    },
    {
     "name": "лёха",
