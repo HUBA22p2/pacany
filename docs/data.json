@@ -1,14 +1,14 @@
 {
- "updated": "10.12 16:54",
+ "updated": "10.12 17:04",
  "week": "2026-W50",
  "people": [
   {
    "name": "Кирилл",
    "role": "сисадмин",
-   "level": 1,
-   "points_week": 1.0,
-   "points": 1.0,
-   "done": 0,
+   "level": 2,
+   "points_week": 3.0,
+   "points": 3.0,
+   "done": 1,
    "task": {
     "title": "Настройка DNS‑forwarder в Docker",
     "text": "Разверни контейнер с Bind9, сконфигурируй его как DNS‑forwarder к публичным DNS‑серверам. Настрой локальный клиент (Linux) использовать этот сервер. Проверь резолвинг внутренних и внешних доменов.",
@@ -20,16 +20,25 @@
     "кидает 100 грн в общак на пиво"
    ],
    "streak": 2,
-   "ach": [],
+   "ach": [
+    "Первая таска"
+   ],
    "goal": "",
    "roadmap": 0,
    "stage": "",
-   "weak": "Настройка DHCP‑relay на MikroTik",
-   "hist": [],
+   "weak": "",
+   "hist": [
+    {
+     "d": "10.12",
+     "title": "Настройка DHCP‑relay на MikroTik",
+     "pts": 2,
+     "late": true
+    }
+   ],
    "months": [
     {
      "m": "2026-12",
-     "p": 1.0
+     "p": 3.0
     }
    ],
    "hours": null,
@@ -230,7 +239,7 @@
   "rows": [
    {
     "name": "Кирилл",
-    "points": 1.0
+    "points": 3.0
    },
    {
     "name": "Никита",
