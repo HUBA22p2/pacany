@@ -1,5 +1,5 @@
 {
- "updated": "10.12 17:34",
+ "updated": "10.12 20:00",
  "week": "2026-W50",
  "people": [
   {
@@ -23,10 +23,10 @@
    "ach": [
     "Первая таска"
    ],
-   "goal": "",
+   "goal": "Strong System Administrator",
    "roadmap": 0,
-   "stage": "",
-   "weak": "",
+   "stage": "Linux core",
+   "weak": "SQL; Python",
    "hist": [
     {
      "d": "10.12",
@@ -111,7 +111,7 @@
    "goal": "DevOps-инженер уровня CKA",
    "roadmap": 0,
    "stage": "Основы Linux и сетей",
-   "weak": "Если в iptables ты создал правило DROP для входящего трафика н…",
+   "weak": "",
    "hist": [],
    "months": [
     {
