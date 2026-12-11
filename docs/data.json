@@ -1,5 +1,5 @@
 {
- "updated": "11.12 21:03",
+ "updated": "11.12 21:13",
  "week": "2026-W50",
  "people": [
   {
@@ -52,8 +52,8 @@
    "points": 1.0,
    "done": 1,
    "task": {
-    "title": "ДРФ (DRF): API заметок с правами",
-    "text": "В Django REST Framework сделай API заметок: модель Note (title, body, is_pinned, owner, created_at), ModelSerializer и ModelViewSet с DefaultRouter на /api/notes/. Подключи TokenAuthentication (эндпоинт /api/token/ через obtain_auth_token) и IsAuthenticated. Пользователь должен видеть и менять только свои заметки: фильтруй get_queryset, а owner ставь в perform_create. Добавь пагинацию по 5 штук, фильтр по is_pinned (django-filter), SearchFilter по title и body, OrderingFilter по created_at и кастомный @action POST /api/notes/{id}/pin/. Напиши минимум 4 теста на APITestCase.",
+    "title": "DRF: оптимизация N+1 и фильтры",
+    "text": "Сделай на Django REST Framework API книжного каталога: модели Author, Book, Review (рейтинг 1–5). Эндпоинт GET /api/books/ должен отдавать книгу с вложенным автором, количеством отзывов и средним рейтингом (аннотации Count/Avg в queryset, select_related для автора). Добавь django-filter (author, min_rating, год), OrderingFilter, SearchFilter по названию и PageNumberPagination с page_size=20. Напиши management-команду seed_books, которая создаёт 2000 книг и ~10000 отзывов, сначала реализуй «наивно» и зафиксируй число запросов, затем оптимизируй. Для БД используй Postgres из docker-compose ниже.",
     "deadline": "пн 14.12",
     "overdue": false
    },
