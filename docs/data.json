@@ -1,5 +1,5 @@
 {
- "updated": "11.12 13:33",
+ "updated": "11.12 16:30",
  "week": "2026-W50",
  "people": [
   {
@@ -90,7 +90,12 @@
    "points_week": 0.5,
    "points": 0.5,
    "done": 1,
-   "task": null,
+   "task": {
+    "title": "Фаервол iptables и hardening SSH",
+    "text": "Подними в Vagrant-ВМ сервер с nginx и SSH. Настрой SSH так, чтобы он принимал только вход по ключу и без root-логина. Затем выстрой iptables с политикой по умолчанию DROP на INPUT: разреши loopback, established-соединения, ICMP echo, SSH и HTTP. Все остальные пакеты логируй через LOG-правило с префиксом и сохрани правила, чтобы они пережили перезагрузку.",
+    "deadline": "пн 14.12",
+    "overdue": false
+   },
    "debts": [
     "проставляется пивом всем троим"
    ],
