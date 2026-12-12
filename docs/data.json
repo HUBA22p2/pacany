@@ -1,5 +1,5 @@
 {
- "updated": "12.12 22:25",
+ "updated": "12.12 22:57",
  "week": "2026-W50",
  "people": [
   {
@@ -63,9 +63,9 @@
     "Первая таска",
     "Серия 3 дня"
    ],
-   "goal": "Python backend-разработчик",
+   "goal": "Хочу стать python developer",
    "roadmap": 0,
-   "stage": "PostgreSQL + ORM",
+   "stage": "SQL и PostgreSQL",
    "weak": "SQL",
    "hist": [
     {
