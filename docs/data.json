@@ -1,5 +1,5 @@
 {
- "updated": "12.12 18:09",
+ "updated": "12.12 20:08",
  "week": "2026-W50",
  "people": [
   {
@@ -18,7 +18,7 @@
    "debts": [
     "проставляется пивом всем троим"
    ],
-   "streak": 3,
+   "streak": 4,
    "ach": [
     "Первая таска",
     "Серия 3 дня"
@@ -26,7 +26,7 @@
    "goal": "Strong System Administrator",
    "roadmap": 0,
    "stage": "Linux core",
-   "weak": "SQL; Python",
+   "weak": "SQL: NOT IN и NULL; SQL; Python",
    "hist": [
     {
      "d": "10.12",
