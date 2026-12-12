@@ -1,5 +1,5 @@
 {
- "updated": "12.12 22:57",
+ "updated": "12.12 23:07",
  "week": "2026-W50",
  "people": [
   {
@@ -58,15 +58,15 @@
     "overdue": false
    },
    "debts": [],
-   "streak": 5,
+   "streak": 6,
    "ach": [
     "Первая таска",
     "Серия 3 дня"
    ],
-   "goal": "Хочу стать python developer",
+   "goal": "Бэкенд на Python: Django REST, FastAPI, Docker",
    "roadmap": 0,
-   "stage": "SQL и PostgreSQL",
-   "weak": "SQL",
+   "stage": "Django REST API",
+   "weak": "Django REST API; SQL",
    "hist": [
     {
      "d": "08.12",
