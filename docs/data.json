@@ -1,5 +1,5 @@
 {
- "updated": "12.12 11:24",
+ "updated": "12.12 11:35",
  "week": "2026-W50",
  "people": [
   {
@@ -12,7 +12,7 @@
    "task": {
     "title": "Настройка DNS‑forwarder в Docker",
     "text": "Разверни контейнер с Bind9, сконфигурируй его как DNS‑forwarder к публичным DNS‑серверам. Настрой локальный клиент (Linux) использовать этот сервер. Проверь резолвинг внутренних и внешних доменов.",
-    "deadline": "вс 13.12",
+    "deadline": "пт 18.12",
     "overdue": false
    },
    "debts": [
@@ -42,7 +42,7 @@
     }
    ],
    "hours": null,
-   "leave": false
+   "leave": true
   },
   {
    "name": "Никита",
