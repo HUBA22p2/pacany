@@ -40,6 +40,6 @@ if(d.project){const pr=d.project;document.getElementById("projwrap").innerHTML=`
 <div class="row"><b>${esc(pr.name)}</b>${pr.repo?`<a href="${esc(pr.repo)}">репо</a>`:""}</div><div class="mut">${esc(pr.pitch)}</div>
 <div class="bar"><i style="width:${pr.progress}%"></i></div><div class="mut">готово ${pr.progress}%</div>
 ${pr.burn&&pr.burn.length>1?(()=>{const W=300,H=70,n=pr.burn.length,mx=Math.max(pr.total||1,...pr.burn.map(b=>b.open));const pts=pr.burn.map((b,i)=>`${(i/(n-1)*W).toFixed(1)},${(H-b.open/mx*H).toFixed(1)}`).join(" ");return `<svg viewBox="0 0 ${W} ${H}" style="width:100%;height:70px;margin:6px 0"><line x1="0" y1="${H-(pr.total/mx)*H}" x2="${W}" y2="${H}" stroke="currentColor" stroke-opacity=".25" stroke-dasharray="4 4"/><polyline points="${pts}" fill="none" stroke="var(--acc)" stroke-width="2.5"/></svg><div class="mut">осталось задач по дням (пунктир — идеальный темп)</div>`})():""}
-<ul>${pr.items.map(i=>`<li class="${i.state==="closed"?"ok":(i.overdue?"bad":"")}">${i.n?"#"+i.n+" ":""}${esc(i.title)} <span class="mut">— ${esc(i.who)}${i.deadline&&i.state!=="closed"?", до "+esc(i.deadline):""}</span></li>`).join("")}</ul></div>`}
+<ul>${pr.items.map(i=>`<li class="${i.state==="closed"?"ok":(i.overdue?"bad":"")}">${i.n?"#"+i.n+" ":""}${esc(i.title)} <span class="mut">— ${esc(i.who)}${i.state==="closed"?"":(i.waits?", ждёт "+esc(i.waits):(i.deadline?", до "+esc(i.deadline):""))}</span></li>`).join("")}</ul></div>`}
 }).catch(()=>{document.getElementById("upd").textContent="не удалось загрузить данные"});
 </script></body></html>
