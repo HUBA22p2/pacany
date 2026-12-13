@@ -18,3 +18,13 @@
 2. Запустите стек: `docker compose up -d`.
 3. Запустите генератор: `python emulator/main.py --devices 5`.
 4. Откройте Grafana на `http://localhost:3000` (логин/пароль из `.env`).
+
+### How to add password file to mosquitto
+1. Create file for passwords
+mosquitto_passwd -c mosquitto/config/passwd iot_user
+2. Dont push file in git
+git check-ignore -v mosquitto/config/passwd
+3. Change config. Change parameter "allow_anonymous" to false
+4. Restart and check
+docker compose up -d --force-recreate mosquitto
+docker compose logs mosquitto
