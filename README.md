@@ -14,10 +14,11 @@
 - `/scripts` — утилиты для бэкапа и сетевой настройки
 
 ### Быстрый старт
-1. Скопируйте `.env.example` в `.env` и задайте пароли.
-2. Запустите стек: `docker compose up -d`.
-3. Запустите генератор: `python emulator/main.py --devices 5`.
-4. Откройте Grafana на `http://localhost:3000` (логин/пароль из `.env`).
+1. cd ./deploy
+2. Скопируйте `.env.example` в `.env` и задайте пароли.
+3. Запустите стек: `docker compose up -d`.
+4. Запустите генератор: `python emulator/main.py --devices 5`.
+5. Откройте Grafana на `http://localhost:3000` (логин/пароль из `.env`).
 
 ### How to add password file to mosquitto
 1. Create file for passwords
